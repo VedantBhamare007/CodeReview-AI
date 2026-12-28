@@ -1,0 +1,16 @@
+.git
+.gitignore
+.venv
+venv
+__pycache__
+*.py[cod]
+.env
+.env.*
+*.log
+*.pem
+*.key
+*credentials*.json
+*service-account*.json
+*service_account*.json
+application_default_credentials.json
+.arcade-agent-verify-token
