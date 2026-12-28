@@ -1,0 +1,16 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+.env.*
+!.env.example
+*.log
+*.pem
+*.key
+*credentials*.json
+*service-account*.json
+*service_account*.json
+application_default_credentials.json
+.arcade-agent-verify-token
+.DS_Store
