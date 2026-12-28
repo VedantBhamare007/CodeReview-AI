@@ -4,6 +4,24 @@ An AI-powered code review workspace built with Gemini on Google Cloud. Paste a s
 
 Built by **Vedant Bhamare** for the Google Skills Arcade Build-a-thon (Evaluator path), December 2026. The project was deployed to Cloud Run and passed the event's functional verification.
 
+## Demo video
+
+[![Watch the CodeReview AI demo](assets/demo-thumbnail.jpg)](https://drive.google.com/file/d/1rf6RiPslL9lUvcBc5C7rzef13eevAEM6/view?usp=sharing)
+
+[Watch the 31-second demo on Google Drive](https://drive.google.com/file/d/1rf6RiPslL9lUvcBc5C7rzef13eevAEM6/view?usp=sharing) · [View the LinkedIn project post](https://lnkd.in/p/d4xzTeGS)
+
+## Application screenshots
+
+Actual results from the deployed application's demonstration, using a JavaScript function with an off-by-one error and incorrect handling of all-negative arrays.
+
+### Code review and findings
+
+![Side-by-side workspace displaying JavaScript input, a 45/100 code health score, and three prioritized findings](assets/review-findings.jpg)
+
+### Suggested refactor
+
+![Original JavaScript function alongside the Gemini-generated refactor with input validation and corrected loop bounds](assets/refactor-result.jpg)
+
 ## Features
 
 - Reviews source code, SQL, shell scripts, Dockerfiles, HTML/CSS, YAML, JSON, pseudocode and other software artifacts.
@@ -70,14 +88,13 @@ CodeReview-AI/
 ├── main.py           # Flask API, structured evaluator and embedded UI
 ├── requirements.txt  # Original deployment dependencies
 ├── Dockerfile        # Container deployment configuration
+├── assets/          # Demo thumbnail and application screenshots
 ├── .gitignore
 ├── .dockerignore
 └── README.md
 ```
 
-## Demo and deployment
-
-[Build-a-thon project demo (LinkedIn)](https://lnkd.in/p/d4xzTeGS)
+## Deployment status
 
 The initial deployment used temporary event credits and is not expected to remain online. This repository contains the source for running the app with your own authorized Google Cloud project.
 
